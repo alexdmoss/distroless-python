@@ -19,6 +19,6 @@ poetry run python app.py
 Gunicorn:
 
 ```sh
-docker build --build-arg=PYTHON_VERSION=3.13 --build-arg=DEBIAN_NAME=trixie --build-arg=PYTHON_DISTROLESS_IMAGE=al3xos/python-distroless:3.13-debian13 -t gunicorn-test .
+docker build --build-arg=PYTHON_VERSION=3.14 --build-arg=DEBIAN_NAME=trixie --build-arg=PYTHON_DISTROLESS_IMAGE=al3xos/python-distroless:3.14-debian13 -t gunicorn-test .
 docker run --rm -p 5000:5000 gunicorn-test
 ```
