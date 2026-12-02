@@ -2,7 +2,7 @@
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
   "extends": ["local>alexos-platform/renovate:automerge"],
   "constraints": {
-    "python": "==3.13.*"
+    "python": "==3.14.*"
   },
   "customManagers": [
     {
@@ -31,11 +31,6 @@
     },
     {
       "description": "Each Python variant stays on its own minor (the preset already disables python minors/majors; this keeps patch lookups per variant)",
-      "matchPackageNames": ["python"],
-      "matchCurrentValue": "/^3\\.13\\./",
-      "allowedVersions": "/^3\\.13\\./"
-    },
-    {
       "matchPackageNames": ["python"],
       "matchCurrentValue": "/^3\\.14\\./",
       "allowedVersions": "/^3\\.14\\./"

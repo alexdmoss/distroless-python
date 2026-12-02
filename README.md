@@ -27,16 +27,16 @@ Usage examples can be found in the [`tests/`](tests/) directory. These are also 
 In general, you're going to want this:
 
 ```dockerfile
-FROM al3xos/python-distroless:3.13-debian13
+FROM al3xos/python-distroless:3.14-debian13
 ```
 
 A debug image also exists:
 
 ```sh
-docker run --rm -it --entrypoint=sh al3xos/python-distroless:3.13-debian13-debug
+docker run --rm -it --entrypoint=sh al3xos/python-distroless:3.14-debian13-debug
 ```
 
-There are variants for Python versions 3.13, 3.14 and 3.15, based on Debian 13. They are built from the `python:3.x-slim-<debian name>` image base (pinned by tag and digest as `PYTHON_BASE_IMAGE` in [`.gitlab-ci.yml`](.gitlab-ci.yml); Renovate bumps the digest whenever upstream rebuilds it).
+There are variants for Python versions 3.14 and 3.15, based on Debian 13. They are built from the `python:3.x-slim-<debian name>` image base (pinned by tag and digest as `PYTHON_BASE_IMAGE` in [`.gitlab-ci.yml`](.gitlab-ci.yml); Renovate bumps the digest whenever upstream rebuilds it).
 
 Both `linux/amd64` and `linux/arm64` variants are pushed. Your docker environment should pull down the one that matches your platform (they are built using `docker buildx`)
 
@@ -47,19 +47,19 @@ Both `linux/amd64` and `linux/arm64` variants are pushed. Your docker environmen
 
 ### python/builder
 
-For convenience, the `builder` image used to create the above is also published. This is **not** in general going to be useful in running python apps, but can be a convenient way to get a top layer that is `python:3.x-slim-<debian name>` but with a non-root user and virtualenv/pipenv/poetry pre-installed - fewer stuff for you to sort in your Dockerfile! (Equivalent tags for 3.14 and 3.15 also exist).
+For convenience, the `builder` image used to create the above is also published. This is **not** in general going to be useful in running python apps, but can be a convenient way to get a top layer that is `python:3.x-slim-<debian name>` but with a non-root user and virtualenv/pipenv/poetry pre-installed - fewer stuff for you to sort in your Dockerfile! (Equivalent tags for 3.15 also exist).
 
 To use it:
 
 ```dockerfile
-FROM al3xos/python-builder:3.13-debian13
+FROM al3xos/python-builder:3.14-debian13
 ```
 
 ---
 
 ## Available Versions
 
-This repo now only publishes Python 3.13, 3.14 and 3.15 images based on Debian 13 (trixie). Tags existed for 3.9, 3.10 and 3.11 and 3.12 using debian12, but are no longer actively maintained due to missing important security fixes.
+This repo now only publishes Python 3.14 and 3.15 images based on Debian 13 (trixie). 3.13 images stopped being built after `3.13.18-debian13`; existing tags remain on Docker Hub but receive no further security fixes. Tags existed for 3.9, 3.10 and 3.11 and 3.12 using debian12, but are no longer actively maintained due to missing important security fixes.
 
 ---
 
