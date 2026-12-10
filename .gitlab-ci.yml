@@ -19,17 +19,17 @@ default:
 variables:
   # renovate: datasource=docker depName=aquasec/trivy
   TRIVY_VERSION: "0.77.0"
-  GOOGLE_DISTROLESS_BASE_IMAGE: "gcr.io/distroless/cc-debian13:latest@sha256:2ff50a5ca32d33e00b1889977ea63e1baec14ae20cc6e0d4eb7559cf788934a0"
-  GOOGLE_DISTROLESS_DEBUG_BASE_IMAGE: "gcr.io/distroless/cc-debian13:debug@sha256:2e282ba15d7fb2facb5ab3cc97af5a5a61b3e1fdb79531e788c8294a19da1d4e"
+  GOOGLE_DISTROLESS_BASE_IMAGE: "gcr.io/distroless/cc-debian13:latest@sha256:d3060f1f46d2e4b2e11b5dfc1244df4402ec9f3e3cc2ecca5eae6bd1ee76890a"
+  GOOGLE_DISTROLESS_DEBUG_BASE_IMAGE: "gcr.io/distroless/cc-debian13:debug@sha256:83d77aa79d94f59196cd465202a399b02b8ddd3b8353153b11c07915accac78e"
 
 .python-3.14-debian13:
   variables:
-    PYTHON_BASE_IMAGE: "python:3.14.10-slim-trixie@sha256:f57c4c23b985d95deea5bc5249e2f9c8a512b4cc9d5d3fd31900cbd2f5f0a604"
+    PYTHON_BASE_IMAGE: "python:3.14.11-slim-trixie@sha256:4f5e968fa5626f4e8cd05b669f930d985d25643c98017d71e4a013f42c5debe0"
     OS_VERSION: debian13
 
 .python-3.15-debian13:
   variables:
-    PYTHON_BASE_IMAGE: "python:3.15.2-slim-trixie@sha256:08a4c22c92b79ec821a7ad49768480039ee5b7accac3955228e75366e30abc8e"
+    PYTHON_BASE_IMAGE: "python:3.15.3-slim-trixie@sha256:3d798c82cc312c95993cb79b1b22b02c838fc5fa6f43beb5cffe75d067cadc4e"
     OS_VERSION: debian13
 
 # --------------------- Build Stages -------------------- #
