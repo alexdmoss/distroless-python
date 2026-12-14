@@ -24,12 +24,12 @@ variables:
 
 .python-3.14-debian13:
   variables:
-    PYTHON_BASE_IMAGE: "python:3.14.11-slim-trixie@sha256:4f5e968fa5626f4e8cd05b669f930d985d25643c98017d71e4a013f42c5debe0"
+    PYTHON_BASE_IMAGE: "python:3.14.11-slim-trixie@sha256:03d49e06b761277805c529646a538515c22d7b1e2240fc62b704b0e027a2ae2e"
     OS_VERSION: debian13
 
 .python-3.15-debian13:
   variables:
-    PYTHON_BASE_IMAGE: "python:3.15.3-slim-trixie@sha256:3d798c82cc312c95993cb79b1b22b02c838fc5fa6f43beb5cffe75d067cadc4e"
+    PYTHON_BASE_IMAGE: "python:3.15.3-slim-trixie@sha256:b70a7fb3e60ceaf202ec9643be7d05cfddd334840ec58c54cda64242d743e41d"
     OS_VERSION: debian13
 
 # --------------------- Build Stages -------------------- #
